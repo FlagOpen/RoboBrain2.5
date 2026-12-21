@@ -117,7 +117,7 @@ class UnifiedInference:
             padding=True,
             return_tensors="pt",
         )
-        inputs = inputs.to("cuda")
+        inputs = inputs.to(self.model.device)
 
         # Inference
         print("Running inference ...")
